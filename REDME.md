@@ -26,3 +26,8 @@ This is a simple interactive webpage created using HTML and JavaScript.
 
 ## Author
 Your Name
+
+##this ia a change in readdme in adhigit checkout mia
+
+dwjbsjnjnsnqggit checkout main
+
